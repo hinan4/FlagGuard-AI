@@ -63,7 +63,7 @@ FlagGuard AI provides a security review layer for feature flag management.
 Clone the repository:
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
+git clone https://github.com/hinan4/FlagGuard-AI.git
 cd FlagGuard-AI
 ```
 
